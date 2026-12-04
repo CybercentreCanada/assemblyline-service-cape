@@ -838,6 +838,10 @@ def generate_al_result(
         if task_id is None:
             task_id = info.get("id", 0)
         file_name_map = CAPE._get_files_json_contents(zip_obj, task_id)
+        #Process the CAPE report section
+        cape_artifact_pids: Dict[str, int] = {}
+        if cape:
+            cape_artifact_pids = process_cape(cape, al_result)
         extracted_memory_dumps = CAPE._extract_artifacts(zip_obj, task_id, cape_artifact_pids, al_result, ontres, file_name_map)
         hh_extracted_memory_dumps = CAPE._extract_hollowshunter(zip_obj, task_id, main_process_tuples, ontres, processtree_id_safelist)
         memory_dumps = (extracted_memory_dumps, hh_extracted_memory_dumps)
@@ -869,10 +873,6 @@ def generate_al_result(
     #Look for buffers in calls and all relevant tables
     if process_map:
         process_buffers(process_map, safelist, al_result)
-    #Process the CAPE report section
-    cape_artifact_pids: Dict[str, int] = {}
-    if cape:
-        cape_artifact_pids = process_cape(cape, al_result)
 
     #Machine information mostly for debugging purpose so last section
     if machine_info:
