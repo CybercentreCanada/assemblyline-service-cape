@@ -726,6 +726,7 @@ def generate_al_result(
     hollowshunter: Dict[str, Any] = api_report.get("hollowshunter", {})
     cape: Dict[str, Any] = api_report.get("CAPE", {})
     network_map: Dict[str, Any] = api_report.get("network_map", {})
+    dropped = api_report.get("dropped", [])
 
     parsed_sysmon = None
     parsed_etw = None
@@ -842,7 +843,7 @@ def generate_al_result(
         cape_artifact_pids: Dict[str, int] = {}
         if cape:
             cape_artifact_pids = process_cape(cape, al_result)
-        extracted_memory_dumps = CAPE._extract_artifacts(zip_obj, task_id, cape_artifact_pids, al_result, ontres, file_name_map)
+        extracted_memory_dumps = CAPE._extract_artifacts(zip_obj, task_id, cape_artifact_pids, al_result, ontres, file_name_map, dropped)
         hh_extracted_memory_dumps = CAPE._extract_hollowshunter(zip_obj, task_id, main_process_tuples, ontres, processtree_id_safelist)
         memory_dumps = (extracted_memory_dumps, hh_extracted_memory_dumps)
     else:
