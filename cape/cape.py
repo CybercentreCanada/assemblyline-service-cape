@@ -2328,10 +2328,10 @@ class CAPE(ServiceBase):
             # has a YARA rule associated with it
             "CAPE": "Memory Dump",
             "procdump": "Memory Dump",
-            "ETW/etw_dns.json": "ETW monitor DNS logs",
-            "ETW/etw_netevent.json": "ETW monitor network event logs",
-            "ETW/etw_proc_spoof.json": "ETW monitor process creation logs",
-            "ETW/wmi_etw.json": "ETW monitor WMI logs",
+            "aux/dns_etw.json": "ETW monitor DNS logs",
+            "aux/network_etw.json": "ETW monitor network event logs",
+            "aux/proc_spoof_etw.json": "ETW monitor process creation logs",
+            "aux/wmi_etw.json": "ETW monitor WMI logs",
         }
         extracted_memory_dumps = []
         if self.request.deep_scan:
