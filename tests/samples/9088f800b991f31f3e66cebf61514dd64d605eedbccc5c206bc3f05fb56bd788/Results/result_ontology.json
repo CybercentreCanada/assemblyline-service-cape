@@ -9,7 +9,7 @@
                 "treeid": null,
                 "processtree": null,
                 "time_observed": null,
-                "session": "ytva6zY4YG3XufNv9Sf6X"
+                "session": "4k7UxHgrGuZwbew6vnf54f"
             },
             "analysis_metadata": {
                 "start_time": "2026-01-07 15:57:32.000",
@@ -39,7 +39,7 @@
                 "treeid": null,
                 "processtree": null,
                 "time_observed": null,
-                "session": "ytva6zY4YG3XufNv9Sf6X"
+                "session": "4k7UxHgrGuZwbew6vnf54f"
             },
             "name": "queries_locale_api",
             "type": "CUCKOO",
@@ -54,7 +54,7 @@
                         "treeid": "e06680d3d7446cbc2376169f92bb35c0a015647a67a81df278006c4b5f989050",
                         "processtree": "?sys32\\cmd.exe",
                         "time_observed": "2026-01-07 15:57:39.315",
-                        "session": "ytva6zY4YG3XufNv9Sf6X"
+                        "session": "4k7UxHgrGuZwbew6vnf54f"
                     },
                     "target": null,
                     "action": null,
@@ -78,7 +78,7 @@
                 "treeid": null,
                 "processtree": null,
                 "time_observed": null,
-                "session": "ytva6zY4YG3XufNv9Sf6X"
+                "session": "4k7UxHgrGuZwbew6vnf54f"
             },
             "name": "creates_suspended_process",
             "type": "CUCKOO",
@@ -89,11 +89,11 @@
                         "tag": "?sys32\\services.exe",
                         "ontology_id": "process_6rgaqhBxDNksirIXNQnOEN",
                         "service_name": "CAPE",
-                        "guid": "{BB738005-7EBE-4160-B27F-8C8924A78DB9}",
+                        "guid": "{87F351BF-4315-43AA-ADCD-7610C7F1A9C2}",
                         "treeid": "a364a5fcf64b5d9e29ba27262a73ccfbb88725651716677862622411c7d3d2f3",
                         "processtree": "?sys32\\services.exe",
                         "time_observed": "2026-01-07 15:57:53.050",
-                        "session": "ytva6zY4YG3XufNv9Sf6X"
+                        "session": "4k7UxHgrGuZwbew6vnf54f"
                     },
                     "target": null,
                     "action": null,
@@ -117,7 +117,7 @@
                 "treeid": null,
                 "processtree": null,
                 "time_observed": null,
-                "session": "ytva6zY4YG3XufNv9Sf6X"
+                "session": "4k7UxHgrGuZwbew6vnf54f"
             },
             "name": "resumethread_remote_process",
             "type": "CUCKOO",
@@ -128,11 +128,11 @@
                         "tag": "?sys32\\services.exe",
                         "ontology_id": "process_6rgaqhBxDNksirIXNQnOEN",
                         "service_name": "CAPE",
-                        "guid": "{BB738005-7EBE-4160-B27F-8C8924A78DB9}",
+                        "guid": "{87F351BF-4315-43AA-ADCD-7610C7F1A9C2}",
                         "treeid": "a364a5fcf64b5d9e29ba27262a73ccfbb88725651716677862622411c7d3d2f3",
                         "processtree": "?sys32\\services.exe",
                         "time_observed": "2026-01-07 15:57:53.050",
-                        "session": "ytva6zY4YG3XufNv9Sf6X"
+                        "session": "4k7UxHgrGuZwbew6vnf54f"
                     },
                     "target": null,
                     "action": null,
@@ -154,11 +154,11 @@
                 "tag": "169.254.128.1:53",
                 "ontology_id": "network_dns_2tOxrGAfkBAsu89okIOAb9",
                 "service_name": "CAPE",
-                "guid": "{91A1CB12-42D9-459D-A67D-256C6DE086EE}",
+                "guid": "{AF1DF571-9464-4B1C-917B-D5C2309EAE3C}",
                 "treeid": "54dc49e62a2b23500556ee3b9502f825c149a5385c21dd0c50e00cc1a0dc659f",
                 "processtree": "169.254.128.1:53",
                 "time_observed": "2026-01-07 15:57:46.946",
-                "session": "ytva6zY4YG3XufNv9Sf6X"
+                "session": "4k7UxHgrGuZwbew6vnf54f"
             },
             "destination_ip": "169.254.128.1",
             "destination_port": 53,
@@ -183,11 +183,11 @@
                 "tag": "169.254.128.1:53",
                 "ontology_id": "network_dns_7kmGY32dahV1TCco25UKrS",
                 "service_name": "CAPE",
-                "guid": "{CE0B32A6-5AC5-4915-B654-D51974515369}",
+                "guid": "{6D35C318-9CBC-42D7-AC68-514182B43313}",
                 "treeid": "54dc49e62a2b23500556ee3b9502f825c149a5385c21dd0c50e00cc1a0dc659f",
                 "processtree": "169.254.128.1:53",
                 "time_observed": "2026-01-07 15:57:48.729",
-                "session": "ytva6zY4YG3XufNv9Sf6X"
+                "session": "4k7UxHgrGuZwbew6vnf54f"
             },
             "destination_ip": "169.254.128.1",
             "destination_port": 53,
@@ -212,11 +212,11 @@
                 "tag": "169.254.128.1:53",
                 "ontology_id": "network_dns_1FSKxmg0k3k9bTKixSH66i",
                 "service_name": "CAPE",
-                "guid": "{22972574-58F8-4A3F-B762-2F817380D3AE}",
+                "guid": "{A59DEDE0-A513-4095-B4D5-02E1790102B5}",
                 "treeid": "54dc49e62a2b23500556ee3b9502f825c149a5385c21dd0c50e00cc1a0dc659f",
                 "processtree": "169.254.128.1:53",
                 "time_observed": "2026-01-07 15:57:49.725",
-                "session": "ytva6zY4YG3XufNv9Sf6X"
+                "session": "4k7UxHgrGuZwbew6vnf54f"
             },
             "destination_ip": "169.254.128.1",
             "destination_port": 53,
@@ -241,11 +241,11 @@
                 "tag": "169.254.128.1:53",
                 "ontology_id": "network_dns_2FFOd8JUgnmx9OuJTxk2yR",
                 "service_name": "CAPE",
-                "guid": "{5FF30E90-6EF7-4D7E-B2AA-7F659F5EFA7A}",
+                "guid": "{1929F2EA-8AA7-4C82-8758-3B6605DA956C}",
                 "treeid": "54dc49e62a2b23500556ee3b9502f825c149a5385c21dd0c50e00cc1a0dc659f",
                 "processtree": "169.254.128.1:53",
                 "time_observed": "2026-01-07 15:57:51.333",
-                "session": "ytva6zY4YG3XufNv9Sf6X"
+                "session": "4k7UxHgrGuZwbew6vnf54f"
             },
             "destination_ip": "169.254.128.1",
             "destination_port": 53,
@@ -270,11 +270,11 @@
                 "tag": "169.254.128.1:53",
                 "ontology_id": "network_dns_uhoEB7F1xTzAI3DWgOdyG",
                 "service_name": "CAPE",
-                "guid": "{C844CFB4-04B5-4C2B-8438-15C5ED55F031}",
+                "guid": "{A7491CED-1CF2-4576-B0DA-DC1655693143}",
                 "treeid": "54dc49e62a2b23500556ee3b9502f825c149a5385c21dd0c50e00cc1a0dc659f",
                 "processtree": "169.254.128.1:53",
                 "time_observed": "2026-01-07 15:57:51.333",
-                "session": "ytva6zY4YG3XufNv9Sf6X"
+                "session": "4k7UxHgrGuZwbew6vnf54f"
             },
             "destination_ip": "169.254.128.1",
             "destination_port": 53,
@@ -299,11 +299,11 @@
                 "tag": "169.254.128.1:53",
                 "ontology_id": "network_dns_1pG9BPXNPu8fHt5u8U0EOz",
                 "service_name": "CAPE",
-                "guid": "{B38377E2-D035-4B93-8ABC-3243E8BB6CC1}",
+                "guid": "{EFE8D4AF-C625-48D0-B983-792F862A35C0}",
                 "treeid": "54dc49e62a2b23500556ee3b9502f825c149a5385c21dd0c50e00cc1a0dc659f",
                 "processtree": "169.254.128.1:53",
                 "time_observed": "2026-01-07 15:57:53.818",
-                "session": "ytva6zY4YG3XufNv9Sf6X"
+                "session": "4k7UxHgrGuZwbew6vnf54f"
             },
             "destination_ip": "169.254.128.1",
             "destination_port": 53,
@@ -328,11 +328,11 @@
                 "tag": "169.254.128.1:53",
                 "ontology_id": "network_dns_154bE5kQEoDYodJlcFRsbC",
                 "service_name": "CAPE",
-                "guid": "{71B98CD4-27E9-4E11-9046-72BF95A5E7F1}",
+                "guid": "{D4DBEE5E-99AE-41BF-85D5-A44046DFF96A}",
                 "treeid": "54dc49e62a2b23500556ee3b9502f825c149a5385c21dd0c50e00cc1a0dc659f",
                 "processtree": "169.254.128.1:53",
                 "time_observed": "2026-01-07 15:57:58.986",
-                "session": "ytva6zY4YG3XufNv9Sf6X"
+                "session": "4k7UxHgrGuZwbew6vnf54f"
             },
             "destination_ip": "169.254.128.1",
             "destination_port": 53,
@@ -357,11 +357,11 @@
                 "tag": "169.254.128.1:53",
                 "ontology_id": "network_dns_6a9jUxMs5UUkXjqGTo9ZqF",
                 "service_name": "CAPE",
-                "guid": "{054CFDC2-FBD6-4117-AD00-7CA32C53722C}",
+                "guid": "{1A4AAE26-9D64-47FE-91FE-B6FDE901F264}",
                 "treeid": "54dc49e62a2b23500556ee3b9502f825c149a5385c21dd0c50e00cc1a0dc659f",
                 "processtree": "169.254.128.1:53",
                 "time_observed": "2026-01-07 15:58:07.455",
-                "session": "ytva6zY4YG3XufNv9Sf6X"
+                "session": "4k7UxHgrGuZwbew6vnf54f"
             },
             "destination_ip": "169.254.128.1",
             "destination_port": 53,
@@ -386,11 +386,11 @@
                 "tag": "169.254.128.1:53",
                 "ontology_id": "network_dns_6Rz2aS5iJRGxkE140E53iS",
                 "service_name": "CAPE",
-                "guid": "{38FB60C2-4C69-4E06-A08F-46799F1DEAA1}",
+                "guid": "{E1931065-85FD-4FBC-8951-7EE5AD7101C4}",
                 "treeid": "54dc49e62a2b23500556ee3b9502f825c149a5385c21dd0c50e00cc1a0dc659f",
                 "processtree": "169.254.128.1:53",
                 "time_observed": "2026-01-07 15:58:05.330",
-                "session": "ytva6zY4YG3XufNv9Sf6X"
+                "session": "4k7UxHgrGuZwbew6vnf54f"
             },
             "destination_ip": "169.254.128.1",
             "destination_port": 53,
@@ -415,11 +415,11 @@
                 "tag": "169.254.128.1:53",
                 "ontology_id": "network_dns_2nrJQxD9H3eSELkoPdjk42",
                 "service_name": "CAPE",
-                "guid": "{36505CEB-F665-409E-955F-745A39E96E04}",
+                "guid": "{174CD2A8-28E2-44C7-91FA-01F217C97378}",
                 "treeid": "54dc49e62a2b23500556ee3b9502f825c149a5385c21dd0c50e00cc1a0dc659f",
                 "processtree": "169.254.128.1:53",
                 "time_observed": "2026-01-07 15:58:09.893",
-                "session": "ytva6zY4YG3XufNv9Sf6X"
+                "session": "4k7UxHgrGuZwbew6vnf54f"
             },
             "destination_ip": "169.254.128.1",
             "destination_port": 53,
@@ -444,11 +444,11 @@
                 "tag": "169.254.128.1:53",
                 "ontology_id": "network_dns_3TLQbvMQqSloZWPnYrFv",
                 "service_name": "CAPE",
-                "guid": "{E96407FD-A804-40FA-8256-663DE3B9EA3C}",
+                "guid": "{B717B31F-1D34-450C-96F2-A450B4AB5E61}",
                 "treeid": "54dc49e62a2b23500556ee3b9502f825c149a5385c21dd0c50e00cc1a0dc659f",
                 "processtree": "169.254.128.1:53",
                 "time_observed": "2026-01-07 15:58:45.769",
-                "session": "ytva6zY4YG3XufNv9Sf6X"
+                "session": "4k7UxHgrGuZwbew6vnf54f"
             },
             "destination_ip": "169.254.128.1",
             "destination_port": 53,
@@ -473,11 +473,11 @@
                 "tag": "169.254.143.255:138",
                 "ontology_id": "network_5mNNaQRbjOD6TuXoJK9OfF",
                 "service_name": "CAPE",
-                "guid": "{D446B43F-BFAA-4DA7-B05E-E9207495D2E6}",
+                "guid": "{ECACA445-2A24-4A6B-AB4D-B1A60DD044EE}",
                 "treeid": "bb8896681f131855d8bc29a2c89cd37e5a8f1136890e3926ab6dd175eab7cb6c",
                 "processtree": "169.254.143.255:138",
                 "time_observed": "2026-01-07 15:58:34.683753",
-                "session": "ytva6zY4YG3XufNv9Sf6X"
+                "session": "4k7UxHgrGuZwbew6vnf54f"
             },
             "destination_ip": "169.254.143.255",
             "destination_port": 138,
@@ -495,11 +495,11 @@
                 "tag": "23.58.186.124:443",
                 "ontology_id": "network_http_PtbjzyhnTePhQFTvseEYj",
                 "service_name": "CAPE",
-                "guid": "{28836BAA-6E83-4B5A-8599-2A7B8C01C185}",
+                "guid": "{EE22A10A-3919-4C59-AE12-EBC42852C1B3}",
                 "treeid": "e1e8e0b1eac74ed207b206e7079594e18a5c33b6bdeef8ff146b0cf185215c01",
                 "processtree": "23.58.186.124:443",
                 "time_observed": "2026-01-07 15:57:32.005144",
-                "session": "ytva6zY4YG3XufNv9Sf6X"
+                "session": "4k7UxHgrGuZwbew6vnf54f"
             },
             "destination_ip": "23.58.186.124",
             "destination_port": 443,
@@ -517,11 +517,11 @@
                 "tag": "23.58.186.124:443",
                 "ontology_id": "network_http_5y8F1jkQjr0UELCcPKthUu",
                 "service_name": "CAPE",
-                "guid": "{6944FEBE-2F9F-4D81-BDBE-5BE98C5D4E02}",
+                "guid": "{80DF4FEE-7531-4CF1-BB72-DDD76822F142}",
                 "treeid": "e1e8e0b1eac74ed207b206e7079594e18a5c33b6bdeef8ff146b0cf185215c01",
                 "processtree": "23.58.186.124:443",
                 "time_observed": "2026-01-07 15:57:35.173895",
-                "session": "ytva6zY4YG3XufNv9Sf6X"
+                "session": "4k7UxHgrGuZwbew6vnf54f"
             },
             "destination_ip": "23.58.186.124",
             "destination_port": 443,
@@ -539,11 +539,11 @@
                 "tag": "74.178.240.61:443",
                 "ontology_id": "network_http_23V7gXVPt3xbSuC08lbojt",
                 "service_name": "CAPE",
-                "guid": "{19345869-FF67-4D01-A2F0-5C5EC96F4ECD}",
+                "guid": "{04D6057E-B5C1-4B91-A2A1-D38DB0D823D0}",
                 "treeid": "3bb739a63f2ff7bcac72fe38b90cd083e7e0b15de252f504ab746699639d016b",
                 "processtree": "74.178.240.61:443",
                 "time_observed": "2026-01-07 15:57:38.929682",
-                "session": "ytva6zY4YG3XufNv9Sf6X"
+                "session": "4k7UxHgrGuZwbew6vnf54f"
             },
             "destination_ip": "74.178.240.61",
             "destination_port": 443,
@@ -561,11 +561,11 @@
                 "tag": "74.178.240.61:443",
                 "ontology_id": "network_http_13nqb11qdXPzkVbMY3P77w",
                 "service_name": "CAPE",
-                "guid": "{58B1BE97-BD1E-4BAE-A204-AA18EEB86936}",
+                "guid": "{99D27052-DBB5-4970-8AE0-D5C1B164C715}",
                 "treeid": "3bb739a63f2ff7bcac72fe38b90cd083e7e0b15de252f504ab746699639d016b",
                 "processtree": "74.178.240.61:443",
                 "time_observed": "2026-01-07 15:57:41.316722",
-                "session": "ytva6zY4YG3XufNv9Sf6X"
+                "session": "4k7UxHgrGuZwbew6vnf54f"
             },
             "destination_ip": "74.178.240.61",
             "destination_port": 443,
@@ -583,11 +583,11 @@
                 "tag": "74.178.240.61:443",
                 "ontology_id": "network_http_3MbBnMNZdSFuweW6ehLlyf",
                 "service_name": "CAPE",
-                "guid": "{21AEB0D3-CC02-4334-963F-845241209EB3}",
+                "guid": "{6D218E4D-95D6-4AEA-8117-7C007ACA2B97}",
                 "treeid": "3bb739a63f2ff7bcac72fe38b90cd083e7e0b15de252f504ab746699639d016b",
                 "processtree": "74.178.240.61:443",
                 "time_observed": "2026-01-07 15:57:44.382745",
-                "session": "ytva6zY4YG3XufNv9Sf6X"
+                "session": "4k7UxHgrGuZwbew6vnf54f"
             },
             "destination_ip": "74.178.240.61",
             "destination_port": 443,
@@ -605,11 +605,11 @@
                 "tag": "74.178.240.61:443",
                 "ontology_id": "network_http_AXbzFGSAIENvT6CgxiNcF",
                 "service_name": "CAPE",
-                "guid": "{3D5B4B15-2BB2-4E9C-80E9-29BE6A0780E8}",
+                "guid": "{CEF5E533-9FD6-4569-9023-F064F1EC3383}",
                 "treeid": "3bb739a63f2ff7bcac72fe38b90cd083e7e0b15de252f504ab746699639d016b",
                 "processtree": "74.178.240.61:443",
                 "time_observed": "2026-01-07 15:57:47.519231",
-                "session": "ytva6zY4YG3XufNv9Sf6X"
+                "session": "4k7UxHgrGuZwbew6vnf54f"
             },
             "destination_ip": "74.178.240.61",
             "destination_port": 443,
@@ -627,11 +627,11 @@
                 "tag": "74.178.240.61:443",
                 "ontology_id": "network_http_6AWYq0itP9nXmTnw6eLAud",
                 "service_name": "CAPE",
-                "guid": "{38773AC5-B95D-4942-92F2-C78E5106E788}",
+                "guid": "{6E1530AB-486D-487C-B42F-6E365B936211}",
                 "treeid": "3bb739a63f2ff7bcac72fe38b90cd083e7e0b15de252f504ab746699639d016b",
                 "processtree": "74.178.240.61:443",
                 "time_observed": "2026-01-07 15:57:50.590948",
-                "session": "ytva6zY4YG3XufNv9Sf6X"
+                "session": "4k7UxHgrGuZwbew6vnf54f"
             },
             "destination_ip": "74.178.240.61",
             "destination_port": 443,
@@ -649,11 +649,11 @@
                 "tag": "74.178.240.61:443",
                 "ontology_id": "network_http_2Qd1VRmEaGiSXtTjiGBws8",
                 "service_name": "CAPE",
-                "guid": "{CEB10D16-40EE-452A-912F-058F8662A5AC}",
+                "guid": "{0AEFCF0A-2AA2-4CFA-ABD5-06EFD7AED970}",
                 "treeid": "3bb739a63f2ff7bcac72fe38b90cd083e7e0b15de252f504ab746699639d016b",
                 "processtree": "74.178.240.61:443",
                 "time_observed": "2026-01-07 15:57:53.685350",
-                "session": "ytva6zY4YG3XufNv9Sf6X"
+                "session": "4k7UxHgrGuZwbew6vnf54f"
             },
             "destination_ip": "74.178.240.61",
             "destination_port": 443,
@@ -671,11 +671,11 @@
                 "tag": "74.178.240.61:443",
                 "ontology_id": "network_http_2QmFhwilwMlh8pD61PWfJo",
                 "service_name": "CAPE",
-                "guid": "{471A20AA-4DBF-4D4C-AF97-F1634B5807A4}",
+                "guid": "{3173AAA9-AC3C-4E8F-9769-0CE45F065C7C}",
                 "treeid": "3bb739a63f2ff7bcac72fe38b90cd083e7e0b15de252f504ab746699639d016b",
                 "processtree": "74.178.240.61:443",
                 "time_observed": "2026-01-07 15:57:56.799055",
-                "session": "ytva6zY4YG3XufNv9Sf6X"
+                "session": "4k7UxHgrGuZwbew6vnf54f"
             },
             "destination_ip": "74.178.240.61",
             "destination_port": 443,
@@ -693,11 +693,11 @@
                 "tag": "128.24.231.64:443",
                 "ontology_id": "network_http_7W3BJJNpM4yCMc7MxNZrh9",
                 "service_name": "CAPE",
-                "guid": "{731324E8-0EFF-40CE-9401-D41F35C33AE2}",
+                "guid": "{FB4842A2-A2D6-42F5-B568-EB0C685AECA5}",
                 "treeid": "d2a7494b1f5f1bd82d6f880b58dc17eca8d8f1e3a393d109e163feb31770e198",
                 "processtree": "128.24.231.64:443",
                 "time_observed": "2026-01-07 15:57:58.626862",
-                "session": "ytva6zY4YG3XufNv9Sf6X"
+                "session": "4k7UxHgrGuZwbew6vnf54f"
             },
             "destination_ip": "128.24.231.64",
             "destination_port": 443,
@@ -715,11 +715,11 @@
                 "tag": "128.24.231.64:443",
                 "ontology_id": "network_http_3i6Zekzuu3CFpPMh5m4RJH",
                 "service_name": "CAPE",
-                "guid": "{FDDEA94C-D8F4-49E9-95C2-869A4C230ADC}",
+                "guid": "{0E5A7049-D329-47AD-AA87-AD4496EC1E1C}",
                 "treeid": "d2a7494b1f5f1bd82d6f880b58dc17eca8d8f1e3a393d109e163feb31770e198",
                 "processtree": "128.24.231.64:443",
                 "time_observed": "2026-01-07 15:57:59.866600",
-                "session": "ytva6zY4YG3XufNv9Sf6X"
+                "session": "4k7UxHgrGuZwbew6vnf54f"
             },
             "destination_ip": "128.24.231.64",
             "destination_port": 443,
@@ -737,11 +737,11 @@
                 "tag": "74.178.240.61:443",
                 "ontology_id": "network_http_1Mm32zv57r8Htq7wgGNz8C",
                 "service_name": "CAPE",
-                "guid": "{59005277-7A06-4D47-83D1-ADA754569929}",
+                "guid": "{063E4C1E-E6D6-494A-892C-ADE87207DF87}",
                 "treeid": "3bb739a63f2ff7bcac72fe38b90cd083e7e0b15de252f504ab746699639d016b",
                 "processtree": "74.178.240.61:443",
                 "time_observed": "2026-01-07 15:57:59.871271",
-                "session": "ytva6zY4YG3XufNv9Sf6X"
+                "session": "4k7UxHgrGuZwbew6vnf54f"
             },
             "destination_ip": "74.178.240.61",
             "destination_port": 443,
@@ -759,11 +759,11 @@
                 "tag": "74.178.240.61:443",
                 "ontology_id": "network_http_292thVHv0qb6MdJZrbQYoB",
                 "service_name": "CAPE",
-                "guid": "{BAE2CEF6-7303-4114-8B9F-A2918AACF9A8}",
+                "guid": "{B5F58252-D5B5-48C8-B450-816DC246A07E}",
                 "treeid": "3bb739a63f2ff7bcac72fe38b90cd083e7e0b15de252f504ab746699639d016b",
                 "processtree": "74.178.240.61:443",
                 "time_observed": "2026-01-07 15:58:02.940723",
-                "session": "ytva6zY4YG3XufNv9Sf6X"
+                "session": "4k7UxHgrGuZwbew6vnf54f"
             },
             "destination_ip": "74.178.240.61",
             "destination_port": 443,
@@ -781,42 +781,17 @@
                 "tag": "74.178.240.61:443",
                 "ontology_id": "network_http_4UmDJw5R5MKzQtzETn7R12",
                 "service_name": "CAPE",
-                "guid": "{49C226CA-FEBF-4D98-BAAD-0DEF2501E303}",
-                "treeid": "2c285937f372c48433ad452431c1ef7206230578318f006cb2f63d2f7065aa20",
-                "processtree": "?pf86\\mozilla firefox\\firefox.exe|74.178.240.61:443",
+                "guid": "{2ACAA3B5-CE2D-4723-961D-FB5378A163B8}",
+                "treeid": "3bb739a63f2ff7bcac72fe38b90cd083e7e0b15de252f504ab746699639d016b",
+                "processtree": "74.178.240.61:443",
                 "time_observed": "2026-01-07 15:58:06.015435",
-                "session": "ytva6zY4YG3XufNv9Sf6X"
+                "session": "4k7UxHgrGuZwbew6vnf54f"
             },
             "destination_ip": "74.178.240.61",
             "destination_port": 443,
             "transport_layer_protocol": "tcp",
             "direction": "outbound",
-            "process": {
-                "objectid": {
-                    "tag": "?pf86\\mozilla firefox\\firefox.exe",
-                    "ontology_id": "process_7VT2GPGVFZS9GMBLKKjaWD",
-                    "service_name": "CAPE",
-                    "guid": "{ecf266f1-826e-695e-f400-000000005700}",
-                    "treeid": "ffec363293db9270f801a8c40df090f1a747ef6fcaecfe32763657fb3697a2e3",
-                    "processtree": "?pf86\\mozilla firefox\\firefox.exe",
-                    "time_observed": "2026-01-07 15:57:34.241",
-                    "session": "ytva6zY4YG3XufNv9Sf6X"
-                },
-                "image": "C:\\Program Files (x86)\\Mozilla Firefox\\firefox.exe",
-                "start_time": "2026-01-07 15:57:34.241",
-                "pobjectid": null,
-                "pimage": null,
-                "pcommand_line": "\"C:\\Program Files (x86)\\Mozilla Firefox\\firefox.exe\" --MOZ_LOG sync,prependheader,timestamp,append,maxsize:1,Dump:5 --MOZ_LOG_FILE C:\\ProgramData\\Mozilla-1de4eec8-1241-4177-a864-e594e8d1fb38\\updates\\E7CF176E110C211B\\backgroundupdate.moz_log --backgroundtask backgroundupdate",
-                "ppid": 5100,
-                "pid": 4136,
-                "command_line": "\"C:\\Program Files (x86)\\Mozilla Firefox\\firefox.exe\" --MOZ_LOG sync,prependheader,timestamp,append,maxsize:1,Dump:5 --MOZ_LOG_FILE C:\\ProgramData\\Mozilla-1de4eec8-1241-4177-a864-e594e8d1fb38\\updates\\E7CF176E110C211B\\backgroundupdate.moz_log --backgroundtask backgroundupdate",
-                "end_time": "2026-01-07 16:01:51.000",
-                "integrity_level": "medium",
-                "image_hash": "B06E7A3DEBDECA7D3F3319E8FADD2BF78B73AD7801C4646B89AC2D0B1791055E",
-                "original_file_name": "firefox.exe",
-                "loaded_modules": null,
-                "services_involved": null
-            },
+            "process": null,
             "source_ip": "169.254.128.11",
             "source_port": 49734,
             "http_details": null,
@@ -828,11 +803,11 @@
                 "tag": "74.178.240.61:443",
                 "ontology_id": "network_http_oCrgGZVO8XPmQJM4AXBHz",
                 "service_name": "CAPE",
-                "guid": "{28D798EA-7B68-458E-A9A0-593D537ECD06}",
+                "guid": "{7852DD29-FCE1-4F9D-8C8D-4937CDB08A9A}",
                 "treeid": "3bb739a63f2ff7bcac72fe38b90cd083e7e0b15de252f504ab746699639d016b",
                 "processtree": "74.178.240.61:443",
                 "time_observed": "2026-01-07 15:58:09.086842",
-                "session": "ytva6zY4YG3XufNv9Sf6X"
+                "session": "4k7UxHgrGuZwbew6vnf54f"
             },
             "destination_ip": "74.178.240.61",
             "destination_port": 443,
@@ -850,11 +825,11 @@
                 "tag": "74.178.240.61:443",
                 "ontology_id": "network_http_XFLQQ7VLWN5GktGBgZLoA",
                 "service_name": "CAPE",
-                "guid": "{26AD3A20-ABDF-48D2-B13A-8DE4075D92B7}",
+                "guid": "{1C9D6129-3292-49A9-8AF4-FD2F56409177}",
                 "treeid": "3bb739a63f2ff7bcac72fe38b90cd083e7e0b15de252f504ab746699639d016b",
                 "processtree": "74.178.240.61:443",
                 "time_observed": "2026-01-07 15:58:12.178438",
-                "session": "ytva6zY4YG3XufNv9Sf6X"
+                "session": "4k7UxHgrGuZwbew6vnf54f"
             },
             "destination_ip": "74.178.240.61",
             "destination_port": 443,
@@ -872,11 +847,11 @@
                 "tag": "74.178.240.61:443",
                 "ontology_id": "network_http_6ORnkbAj57p3D5r3sMBeDn",
                 "service_name": "CAPE",
-                "guid": "{FC28F885-296D-4BF2-B7C6-CDF840769C2C}",
+                "guid": "{6597A54A-D80F-44AB-99AF-B05E9F4413D0}",
                 "treeid": "3bb739a63f2ff7bcac72fe38b90cd083e7e0b15de252f504ab746699639d016b",
                 "processtree": "74.178.240.61:443",
                 "time_observed": "2026-01-07 15:58:15.294756",
-                "session": "ytva6zY4YG3XufNv9Sf6X"
+                "session": "4k7UxHgrGuZwbew6vnf54f"
             },
             "destination_ip": "74.178.240.61",
             "destination_port": 443,
@@ -894,11 +869,11 @@
                 "tag": "74.178.240.61:443",
                 "ontology_id": "network_http_79PqYhuzC3jGqrEwVaBFwx",
                 "service_name": "CAPE",
-                "guid": "{3389EEAB-C74A-4FCB-A8B3-5D64F694179C}",
+                "guid": "{7698F219-91B8-471D-BC3B-33B0A2CEF10C}",
                 "treeid": "3bb739a63f2ff7bcac72fe38b90cd083e7e0b15de252f504ab746699639d016b",
                 "processtree": "74.178.240.61:443",
                 "time_observed": "2026-01-07 15:58:18.384556",
-                "session": "ytva6zY4YG3XufNv9Sf6X"
+                "session": "4k7UxHgrGuZwbew6vnf54f"
             },
             "destination_ip": "74.178.240.61",
             "destination_port": 443,
@@ -916,11 +891,11 @@
                 "tag": "74.178.240.61:443",
                 "ontology_id": "network_http_7hXVTs93wbSTOrdrnkv94v",
                 "service_name": "CAPE",
-                "guid": "{C13B9840-7379-46FE-A04A-FBE9FDA1E504}",
+                "guid": "{4E4601E3-2AE8-42B0-A5CB-71B9CDBC7A48}",
                 "treeid": "3bb739a63f2ff7bcac72fe38b90cd083e7e0b15de252f504ab746699639d016b",
                 "processtree": "74.178.240.61:443",
                 "time_observed": "2026-01-07 15:58:21.503453",
-                "session": "ytva6zY4YG3XufNv9Sf6X"
+                "session": "4k7UxHgrGuZwbew6vnf54f"
             },
             "destination_ip": "74.178.240.61",
             "destination_port": 443,
@@ -938,11 +913,11 @@
                 "tag": "74.178.240.61:443",
                 "ontology_id": "network_http_7eVVRu5vC6vJB4ZJmEEihd",
                 "service_name": "CAPE",
-                "guid": "{67672234-93FA-42D4-A2C0-102E016BD82A}",
+                "guid": "{4F891128-BD52-42E4-9C94-AC53ACB985EB}",
                 "treeid": "3bb739a63f2ff7bcac72fe38b90cd083e7e0b15de252f504ab746699639d016b",
                 "processtree": "74.178.240.61:443",
                 "time_observed": "2026-01-07 15:58:24.575959",
-                "session": "ytva6zY4YG3XufNv9Sf6X"
+                "session": "4k7UxHgrGuZwbew6vnf54f"
             },
             "destination_ip": "74.178.240.61",
             "destination_port": 443,
@@ -960,11 +935,11 @@
                 "tag": "74.178.240.61:443",
                 "ontology_id": "network_http_5U4VTUbjm8lnFNz3cJUz58",
                 "service_name": "CAPE",
-                "guid": "{5A9555AF-456B-4A01-B8D5-DB0D245C288E}",
+                "guid": "{5450EF20-F2AD-4BAF-BEC6-3774A372DFDC}",
                 "treeid": "3bb739a63f2ff7bcac72fe38b90cd083e7e0b15de252f504ab746699639d016b",
                 "processtree": "74.178.240.61:443",
                 "time_observed": "2026-01-07 15:58:27.646918",
-                "session": "ytva6zY4YG3XufNv9Sf6X"
+                "session": "4k7UxHgrGuZwbew6vnf54f"
             },
             "destination_ip": "74.178.240.61",
             "destination_port": 443,
@@ -982,11 +957,11 @@
                 "tag": "74.178.240.61:443",
                 "ontology_id": "network_http_6DRPE5Esrd8XyBlLon2SL1",
                 "service_name": "CAPE",
-                "guid": "{EEE7F503-1FF0-4468-B460-AD5C7AD72406}",
+                "guid": "{F7A8E6D1-2188-43E8-8B64-47DEADA28236}",
                 "treeid": "3bb739a63f2ff7bcac72fe38b90cd083e7e0b15de252f504ab746699639d016b",
                 "processtree": "74.178.240.61:443",
                 "time_observed": "2026-01-07 15:58:30.720852",
-                "session": "ytva6zY4YG3XufNv9Sf6X"
+                "session": "4k7UxHgrGuZwbew6vnf54f"
             },
             "destination_ip": "74.178.240.61",
             "destination_port": 443,
@@ -1004,11 +979,11 @@
                 "tag": "74.178.240.61:443",
                 "ontology_id": "network_http_HGsrXqjCe4dmjE3vZERJM",
                 "service_name": "CAPE",
-                "guid": "{4892B82F-B7D5-473E-BF57-5BEB71A50797}",
+                "guid": "{5E5FB091-4C7B-4C7E-9803-09F846DE4BBA}",
                 "treeid": "3bb739a63f2ff7bcac72fe38b90cd083e7e0b15de252f504ab746699639d016b",
                 "processtree": "74.178.240.61:443",
                 "time_observed": "2026-01-07 15:58:33.790814",
-                "session": "ytva6zY4YG3XufNv9Sf6X"
+                "session": "4k7UxHgrGuZwbew6vnf54f"
             },
             "destination_ip": "74.178.240.61",
             "destination_port": 443,
@@ -1026,11 +1001,11 @@
                 "tag": "74.178.240.61:443",
                 "ontology_id": "network_http_3C4FafuX6LPjshNzwJ8Udo",
                 "service_name": "CAPE",
-                "guid": "{19D210F0-4823-4FA0-8123-AE75FF814221}",
+                "guid": "{A8B22E92-FA36-4300-8C35-5D68B8273E76}",
                 "treeid": "3bb739a63f2ff7bcac72fe38b90cd083e7e0b15de252f504ab746699639d016b",
                 "processtree": "74.178.240.61:443",
                 "time_observed": "2026-01-07 15:58:36.880326",
-                "session": "ytva6zY4YG3XufNv9Sf6X"
+                "session": "4k7UxHgrGuZwbew6vnf54f"
             },
             "destination_ip": "74.178.240.61",
             "destination_port": 443,
@@ -1048,11 +1023,11 @@
                 "tag": "74.178.240.61:443",
                 "ontology_id": "network_http_31gIplhLJsDtbT5bLzdvhl",
                 "service_name": "CAPE",
-                "guid": "{3D0B90C9-BB88-4A89-ADC7-68C6C5E98A9E}",
+                "guid": "{95FF1EEF-B737-4004-9B75-391AE6028A76}",
                 "treeid": "3bb739a63f2ff7bcac72fe38b90cd083e7e0b15de252f504ab746699639d016b",
                 "processtree": "74.178.240.61:443",
                 "time_observed": "2026-01-07 15:58:39.998402",
-                "session": "ytva6zY4YG3XufNv9Sf6X"
+                "session": "4k7UxHgrGuZwbew6vnf54f"
             },
             "destination_ip": "74.178.240.61",
             "destination_port": 443,
@@ -1070,11 +1045,11 @@
                 "tag": "74.178.240.61:443",
                 "ontology_id": "network_http_3Z0nn1ECNjixMqGrIWrvQu",
                 "service_name": "CAPE",
-                "guid": "{1093A634-719C-4013-9C30-A7A59BEBA26B}",
+                "guid": "{7B9F3A04-EDE4-416D-8AD0-35538490C334}",
                 "treeid": "3bb739a63f2ff7bcac72fe38b90cd083e7e0b15de252f504ab746699639d016b",
                 "processtree": "74.178.240.61:443",
                 "time_observed": "2026-01-07 15:58:43.071424",
-                "session": "ytva6zY4YG3XufNv9Sf6X"
+                "session": "4k7UxHgrGuZwbew6vnf54f"
             },
             "destination_ip": "74.178.240.61",
             "destination_port": 443,
@@ -1092,11 +1067,11 @@
                 "tag": "74.178.240.61:443",
                 "ontology_id": "network_http_NDDW49H3m8Y2p8e0ksLns",
                 "service_name": "CAPE",
-                "guid": "{9B28D0D7-BEAE-49F4-B8B8-7DBBE4BD02E2}",
+                "guid": "{7AFAEAF7-8B97-4363-8AD1-9A053EB873B1}",
                 "treeid": "3bb739a63f2ff7bcac72fe38b90cd083e7e0b15de252f504ab746699639d016b",
                 "processtree": "74.178.240.61:443",
                 "time_observed": "2026-01-07 15:58:46.142502",
-                "session": "ytva6zY4YG3XufNv9Sf6X"
+                "session": "4k7UxHgrGuZwbew6vnf54f"
             },
             "destination_ip": "74.178.240.61",
             "destination_port": 443,
@@ -1114,11 +1089,11 @@
                 "tag": "74.178.240.61:443",
                 "ontology_id": "network_http_7jw5mIw4FRrO0yeVPO88ke",
                 "service_name": "CAPE",
-                "guid": "{CDC99009-3758-4348-9C41-9EB971B56C75}",
+                "guid": "{FBD8203A-09D1-4B5B-B4F8-F8E723E19449}",
                 "treeid": "3bb739a63f2ff7bcac72fe38b90cd083e7e0b15de252f504ab746699639d016b",
                 "processtree": "74.178.240.61:443",
                 "time_observed": "2026-01-07 15:58:49.215799",
-                "session": "ytva6zY4YG3XufNv9Sf6X"
+                "session": "4k7UxHgrGuZwbew6vnf54f"
             },
             "destination_ip": "74.178.240.61",
             "destination_port": 443,
@@ -1136,11 +1111,11 @@
                 "tag": "74.178.240.61:443",
                 "ontology_id": "network_http_5zcDWvAlIlCtKyf6CEZZ2M",
                 "service_name": "CAPE",
-                "guid": "{038AC20F-8506-4B83-A4CD-23A003B5F4DF}",
+                "guid": "{B975653C-7E6F-4DEF-824B-F225283D585F}",
                 "treeid": "3bb739a63f2ff7bcac72fe38b90cd083e7e0b15de252f504ab746699639d016b",
                 "processtree": "74.178.240.61:443",
                 "time_observed": "2026-01-07 15:58:52.286684",
-                "session": "ytva6zY4YG3XufNv9Sf6X"
+                "session": "4k7UxHgrGuZwbew6vnf54f"
             },
             "destination_ip": "74.178.240.61",
             "destination_port": 443,
@@ -1158,11 +1133,11 @@
                 "tag": "74.178.240.61:443",
                 "ontology_id": "network_http_72zUWDRHqul2AloPjFaRd7",
                 "service_name": "CAPE",
-                "guid": "{F5846EA2-A77A-4CEE-BB61-3360A27FCBC9}",
+                "guid": "{100E9C9B-41C1-4AD9-A034-A757C125A49E}",
                 "treeid": "3bb739a63f2ff7bcac72fe38b90cd083e7e0b15de252f504ab746699639d016b",
                 "processtree": "74.178.240.61:443",
                 "time_observed": "2026-01-07 15:58:55.359561",
-                "session": "ytva6zY4YG3XufNv9Sf6X"
+                "session": "4k7UxHgrGuZwbew6vnf54f"
             },
             "destination_ip": "74.178.240.61",
             "destination_port": 443,
@@ -1180,11 +1155,11 @@
                 "tag": "74.178.240.61:443",
                 "ontology_id": "network_http_2IwUbzzkTMemIpgcafKq49",
                 "service_name": "CAPE",
-                "guid": "{BDA955DA-820F-4198-87F8-A22E43AB3B6E}",
+                "guid": "{114EA27F-2875-41F5-BBB5-0269F00BD306}",
                 "treeid": "3bb739a63f2ff7bcac72fe38b90cd083e7e0b15de252f504ab746699639d016b",
                 "processtree": "74.178.240.61:443",
                 "time_observed": "2026-01-07 15:58:58.431600",
-                "session": "ytva6zY4YG3XufNv9Sf6X"
+                "session": "4k7UxHgrGuZwbew6vnf54f"
             },
             "destination_ip": "74.178.240.61",
             "destination_port": 443,
@@ -1202,11 +1177,11 @@
                 "tag": "74.178.240.61:443",
                 "ontology_id": "network_http_156IaBBUz8RyiZWuWa0iCL",
                 "service_name": "CAPE",
-                "guid": "{AC162799-8343-4620-814C-858A5CA6DCDC}",
+                "guid": "{42E36A32-88BD-4B8A-950A-7C82FE5E4277}",
                 "treeid": "3bb739a63f2ff7bcac72fe38b90cd083e7e0b15de252f504ab746699639d016b",
                 "processtree": "74.178.240.61:443",
                 "time_observed": "2026-01-07 15:59:01.520414",
-                "session": "ytva6zY4YG3XufNv9Sf6X"
+                "session": "4k7UxHgrGuZwbew6vnf54f"
             },
             "destination_ip": "74.178.240.61",
             "destination_port": 443,
@@ -1224,11 +1199,11 @@
                 "tag": "74.178.240.61:443",
                 "ontology_id": "network_http_79ORN6iP6ar97XsPeKCChn",
                 "service_name": "CAPE",
-                "guid": "{239FF1B9-1B30-4BFE-88EC-6C30FC3643D5}",
+                "guid": "{0AC45704-32A1-49F7-AE08-313B2D026371}",
                 "treeid": "3bb739a63f2ff7bcac72fe38b90cd083e7e0b15de252f504ab746699639d016b",
                 "processtree": "74.178.240.61:443",
                 "time_observed": "2026-01-07 15:59:04.638714",
-                "session": "ytva6zY4YG3XufNv9Sf6X"
+                "session": "4k7UxHgrGuZwbew6vnf54f"
             },
             "destination_ip": "74.178.240.61",
             "destination_port": 443,
@@ -1246,11 +1221,11 @@
                 "tag": "74.178.240.61:443",
                 "ontology_id": "network_http_ahCD5Bza2fUA7vXJ15veB",
                 "service_name": "CAPE",
-                "guid": "{2F6D63C3-43BF-4501-91DA-579F604B4A5E}",
+                "guid": "{9D1ACB2A-4683-4723-92EB-3EDEC883B51E}",
                 "treeid": "3bb739a63f2ff7bcac72fe38b90cd083e7e0b15de252f504ab746699639d016b",
                 "processtree": "74.178.240.61:443",
                 "time_observed": "2026-01-07 15:59:07.712304",
-                "session": "ytva6zY4YG3XufNv9Sf6X"
+                "session": "4k7UxHgrGuZwbew6vnf54f"
             },
             "destination_ip": "74.178.240.61",
             "destination_port": 443,
@@ -1268,11 +1243,11 @@
                 "tag": "74.178.240.61:443",
                 "ontology_id": "network_http_5BwccwrMpu9TfFqLrc3JH5",
                 "service_name": "CAPE",
-                "guid": "{C91B1448-C10E-4D7A-87AF-BF8BCF9AD07C}",
+                "guid": "{F77052C4-CD35-402C-BD98-C8A117E65F56}",
                 "treeid": "3bb739a63f2ff7bcac72fe38b90cd083e7e0b15de252f504ab746699639d016b",
                 "processtree": "74.178.240.61:443",
                 "time_observed": "2026-01-07 15:59:10.786948",
-                "session": "ytva6zY4YG3XufNv9Sf6X"
+                "session": "4k7UxHgrGuZwbew6vnf54f"
             },
             "destination_ip": "74.178.240.61",
             "destination_port": 443,
@@ -1290,11 +1265,11 @@
                 "tag": "74.178.240.61:443",
                 "ontology_id": "network_http_2djA76x3K1AUq1uqCqb6gR",
                 "service_name": "CAPE",
-                "guid": "{D741ECBE-8EA8-49FC-B68E-A4C2CA469B06}",
+                "guid": "{178CEBAB-DE61-4D8F-92F6-ED5EEF332763}",
                 "treeid": "3bb739a63f2ff7bcac72fe38b90cd083e7e0b15de252f504ab746699639d016b",
                 "processtree": "74.178.240.61:443",
                 "time_observed": "2026-01-07 15:59:13.855260",
-                "session": "ytva6zY4YG3XufNv9Sf6X"
+                "session": "4k7UxHgrGuZwbew6vnf54f"
             },
             "destination_ip": "74.178.240.61",
             "destination_port": 443,
@@ -1312,11 +1287,11 @@
                 "tag": "74.178.240.61:443",
                 "ontology_id": "network_http_EV6vubc7Z3Pu3eJDcoS4w",
                 "service_name": "CAPE",
-                "guid": "{A3A65C8A-4333-4569-824B-E9FA44A9D0AC}",
+                "guid": "{88C18CCA-77FF-42D0-A54A-0F03E5B5A6AD}",
                 "treeid": "3bb739a63f2ff7bcac72fe38b90cd083e7e0b15de252f504ab746699639d016b",
                 "processtree": "74.178.240.61:443",
                 "time_observed": "2026-01-07 15:59:16.926907",
-                "session": "ytva6zY4YG3XufNv9Sf6X"
+                "session": "4k7UxHgrGuZwbew6vnf54f"
             },
             "destination_ip": "74.178.240.61",
             "destination_port": 443,
@@ -1334,11 +1309,11 @@
                 "tag": "74.178.240.61:443",
                 "ontology_id": "network_http_1GaISLzOZlOdNLdbdv319k",
                 "service_name": "CAPE",
-                "guid": "{06AB06D3-187D-4A49-87D3-FE7167108A61}",
+                "guid": "{C3675C3B-B6C3-4DE0-89B3-916543DC64E1}",
                 "treeid": "3bb739a63f2ff7bcac72fe38b90cd083e7e0b15de252f504ab746699639d016b",
                 "processtree": "74.178.240.61:443",
                 "time_observed": "2026-01-07 15:59:20.000487",
-                "session": "ytva6zY4YG3XufNv9Sf6X"
+                "session": "4k7UxHgrGuZwbew6vnf54f"
             },
             "destination_ip": "74.178.240.61",
             "destination_port": 443,
@@ -1356,11 +1331,11 @@
                 "tag": "74.178.240.61:443",
                 "ontology_id": "network_http_7aYH7P0sTYsjcevHF03XmL",
                 "service_name": "CAPE",
-                "guid": "{AD904C5B-39BB-428A-84E3-909BFCCAF379}",
+                "guid": "{C6B8BE85-A11D-4E53-9B69-CBA0E592598A}",
                 "treeid": "3bb739a63f2ff7bcac72fe38b90cd083e7e0b15de252f504ab746699639d016b",
                 "processtree": "74.178.240.61:443",
                 "time_observed": "2026-01-07 15:59:23.071330",
-                "session": "ytva6zY4YG3XufNv9Sf6X"
+                "session": "4k7UxHgrGuZwbew6vnf54f"
             },
             "destination_ip": "74.178.240.61",
             "destination_port": 443,
@@ -1378,11 +1353,11 @@
                 "tag": "74.178.240.61:443",
                 "ontology_id": "network_http_2xHOqGOIHte1uUpw9bRbdP",
                 "service_name": "CAPE",
-                "guid": "{9D48BC2E-FE4C-43AA-A021-90FEA0B9F6B8}",
+                "guid": "{7D734337-9D25-4558-9936-8B1FEB776B56}",
                 "treeid": "3bb739a63f2ff7bcac72fe38b90cd083e7e0b15de252f504ab746699639d016b",
                 "processtree": "74.178.240.61:443",
                 "time_observed": "2026-01-07 15:59:26.162801",
-                "session": "ytva6zY4YG3XufNv9Sf6X"
+                "session": "4k7UxHgrGuZwbew6vnf54f"
             },
             "destination_ip": "74.178.240.61",
             "destination_port": 443,
@@ -1400,11 +1375,11 @@
                 "tag": "74.178.240.61:443",
                 "ontology_id": "network_http_3tp3K8aLecQy44FI24tB3I",
                 "service_name": "CAPE",
-                "guid": "{5955D6F9-F867-43C5-83A0-ED47DEDD9B5D}",
+                "guid": "{353E4D55-D018-4C25-9D6C-64E80D265094}",
                 "treeid": "3bb739a63f2ff7bcac72fe38b90cd083e7e0b15de252f504ab746699639d016b",
                 "processtree": "74.178.240.61:443",
                 "time_observed": "2026-01-07 15:59:29.278724",
-                "session": "ytva6zY4YG3XufNv9Sf6X"
+                "session": "4k7UxHgrGuZwbew6vnf54f"
             },
             "destination_ip": "74.178.240.61",
             "destination_port": 443,
@@ -1422,11 +1397,11 @@
                 "tag": "74.178.240.61:443",
                 "ontology_id": "network_http_4eBY4N1MJbe09SzKOJXEzZ",
                 "service_name": "CAPE",
-                "guid": "{904CDF86-30E6-4DA5-89BF-8D0453A5438A}",
+                "guid": "{F9B4FB09-D81C-4A15-806B-DA85426BAE61}",
                 "treeid": "3bb739a63f2ff7bcac72fe38b90cd083e7e0b15de252f504ab746699639d016b",
                 "processtree": "74.178.240.61:443",
                 "time_observed": "2026-01-07 15:59:32.351210",
-                "session": "ytva6zY4YG3XufNv9Sf6X"
+                "session": "4k7UxHgrGuZwbew6vnf54f"
             },
             "destination_ip": "74.178.240.61",
             "destination_port": 443,
@@ -1444,11 +1419,11 @@
                 "tag": "74.178.240.61:443",
                 "ontology_id": "network_http_7dpCkPYzw0VBDxBo7DqPEb",
                 "service_name": "CAPE",
-                "guid": "{05ED93DE-2941-49DB-9570-10FC1D69FBDC}",
+                "guid": "{A7D0EBF1-FCF8-403C-B4C9-4ADEAE41FAB4}",
                 "treeid": "3bb739a63f2ff7bcac72fe38b90cd083e7e0b15de252f504ab746699639d016b",
                 "processtree": "74.178.240.61:443",
                 "time_observed": "2026-01-07 15:59:35.422311",
-                "session": "ytva6zY4YG3XufNv9Sf6X"
+                "session": "4k7UxHgrGuZwbew6vnf54f"
             },
             "destination_ip": "74.178.240.61",
             "destination_port": 443,
@@ -1466,11 +1441,11 @@
                 "tag": "74.178.240.61:443",
                 "ontology_id": "network_http_4dWHrCxn9TGnZy6Q4xpSix",
                 "service_name": "CAPE",
-                "guid": "{92047909-06DE-4B22-B263-A9F0401A85FE}",
+                "guid": "{710DA3C8-E12D-4404-95D5-F31EBD179111}",
                 "treeid": "3bb739a63f2ff7bcac72fe38b90cd083e7e0b15de252f504ab746699639d016b",
                 "processtree": "74.178.240.61:443",
                 "time_observed": "2026-01-07 15:59:38.495624",
-                "session": "ytva6zY4YG3XufNv9Sf6X"
+                "session": "4k7UxHgrGuZwbew6vnf54f"
             },
             "destination_ip": "74.178.240.61",
             "destination_port": 443,
@@ -1488,11 +1463,11 @@
                 "tag": "74.178.240.61:443",
                 "ontology_id": "network_http_1x6pGjgF0uZvZqIWaECLs2",
                 "service_name": "CAPE",
-                "guid": "{D8626C27-F701-4617-B7EE-D3DD24C5E2A8}",
+                "guid": "{555AAE2D-47B1-4AF6-94F8-4FFAC1618927}",
                 "treeid": "3bb739a63f2ff7bcac72fe38b90cd083e7e0b15de252f504ab746699639d016b",
                 "processtree": "74.178.240.61:443",
                 "time_observed": "2026-01-07 15:59:41.566530",
-                "session": "ytva6zY4YG3XufNv9Sf6X"
+                "session": "4k7UxHgrGuZwbew6vnf54f"
             },
             "destination_ip": "74.178.240.61",
             "destination_port": 443,
@@ -1510,11 +1485,11 @@
                 "tag": "74.178.240.61:443",
                 "ontology_id": "network_http_3yU3MI8BQKEKNqxbkKHJ10",
                 "service_name": "CAPE",
-                "guid": "{9CB9B23D-1C6D-4C10-AB25-FDA8106B1351}",
+                "guid": "{3546B9D5-C9F3-47D6-AC25-93778594EA70}",
                 "treeid": "3bb739a63f2ff7bcac72fe38b90cd083e7e0b15de252f504ab746699639d016b",
                 "processtree": "74.178.240.61:443",
                 "time_observed": "2026-01-07 15:59:44.640393",
-                "session": "ytva6zY4YG3XufNv9Sf6X"
+                "session": "4k7UxHgrGuZwbew6vnf54f"
             },
             "destination_ip": "74.178.240.61",
             "destination_port": 443,
@@ -1532,11 +1507,11 @@
                 "tag": "74.178.240.61:443",
                 "ontology_id": "network_http_5E7t67U9hJhQ9Wp0wMwQ8c",
                 "service_name": "CAPE",
-                "guid": "{5B1C4A6A-491C-453C-A56E-AD06A3E28BA1}",
+                "guid": "{AF06989B-5E9C-4D28-A0F9-71D39AC96D7D}",
                 "treeid": "3bb739a63f2ff7bcac72fe38b90cd083e7e0b15de252f504ab746699639d016b",
                 "processtree": "74.178.240.61:443",
                 "time_observed": "2026-01-07 15:59:47.710003",
-                "session": "ytva6zY4YG3XufNv9Sf6X"
+                "session": "4k7UxHgrGuZwbew6vnf54f"
             },
             "destination_ip": "74.178.240.61",
             "destination_port": 443,
@@ -1651,7 +1626,7 @@
                 "treeid": "bbf11632b848f867cee2750930f9c494e5ff7ee7b565cbf2797546be4f44ade0",
                 "processtree": "?sys32\\bitsadmin.exe",
                 "time_observed": "2026-01-07 15:57:42.972",
-                "session": "ytva6zY4YG3XufNv9Sf6X"
+                "session": "4k7UxHgrGuZwbew6vnf54f"
             },
             "image": "C:\\Windows\\SysWOW64\\bitsadmin.exe",
             "start_time": "2026-01-07 15:57:42.972",
@@ -1682,7 +1657,7 @@
                 "treeid": "e06680d3d7446cbc2376169f92bb35c0a015647a67a81df278006c4b5f989050",
                 "processtree": "?sys32\\cmd.exe",
                 "time_observed": "2026-01-07 15:57:42.437",
-                "session": "ytva6zY4YG3XufNv9Sf6X"
+                "session": "4k7UxHgrGuZwbew6vnf54f"
             },
             "image": "C:\\Windows\\SysWOW64\\cmd.exe",
             "start_time": "2026-01-07 15:57:42.437",
@@ -1718,7 +1693,7 @@
                 "treeid": "e06680d3d7446cbc2376169f92bb35c0a015647a67a81df278006c4b5f989050",
                 "processtree": "?sys32\\cmd.exe",
                 "time_observed": "2026-01-07 15:57:39.315",
-                "session": "ytva6zY4YG3XufNv9Sf6X"
+                "session": "4k7UxHgrGuZwbew6vnf54f"
             },
             "image": "C:\\Windows\\SysWOW64\\cmd.exe",
             "start_time": "2026-01-07 15:57:39.315",
@@ -1751,7 +1726,7 @@
                 "treeid": "ffec363293db9270f801a8c40df090f1a747ef6fcaecfe32763657fb3697a2e3",
                 "processtree": "?pf86\\mozilla firefox\\firefox.exe",
                 "time_observed": "2026-01-07 15:57:34.241",
-                "session": "ytva6zY4YG3XufNv9Sf6X"
+                "session": "4k7UxHgrGuZwbew6vnf54f"
             },
             "image": "C:\\Program Files (x86)\\Mozilla Firefox\\firefox.exe",
             "start_time": "2026-01-07 15:57:34.241",
@@ -1777,7 +1752,7 @@
                 "treeid": "9acf52194606b6f1826aec883667c537744bc1b7cdcf1dc82189c5441b19fb1a",
                 "processtree": "?pf86\\mozilla firefox\\firefox.exe|?pf86\\mozilla firefox\\firefox.exe",
                 "time_observed": "2026-01-07 15:57:40.470",
-                "session": "ytva6zY4YG3XufNv9Sf6X"
+                "session": "4k7UxHgrGuZwbew6vnf54f"
             },
             "image": "C:\\Program Files (x86)\\Mozilla Firefox\\firefox.exe",
             "start_time": "2026-01-07 15:57:40.470",
@@ -1789,7 +1764,7 @@
                 "treeid": "ffec363293db9270f801a8c40df090f1a747ef6fcaecfe32763657fb3697a2e3",
                 "processtree": "?pf86\\mozilla firefox\\firefox.exe",
                 "time_observed": "2026-01-07 15:57:34.241",
-                "session": "ytva6zY4YG3XufNv9Sf6X"
+                "session": "4k7UxHgrGuZwbew6vnf54f"
             },
             "pimage": "C:\\Program Files (x86)\\Mozilla Firefox\\firefox.exe",
             "pcommand_line": "\"C:\\Program Files (x86)\\Mozilla Firefox\\firefox.exe\" --MOZ_LOG sync,prependheader,timestamp,append,maxsize:1,Dump:5 --MOZ_LOG_FILE C:\\ProgramData\\Mozilla-1de4eec8-1241-4177-a864-e594e8d1fb38\\updates\\E7CF176E110C211B\\backgroundupdate.moz_log --backgroundtask backgroundupdate",
@@ -1812,7 +1787,7 @@
                 "treeid": "cb97843cdc4f965a5b30b2cdaf7db26ce72b8d417398d2519ac888f4f05e7a28",
                 "processtree": "?sys32\\waasmedicagent.exe|?sys32\\conhost.exe",
                 "time_observed": "2026-01-07 15:57:57.461",
-                "session": "ytva6zY4YG3XufNv9Sf6X"
+                "session": "4k7UxHgrGuZwbew6vnf54f"
             },
             "image": "C:\\Windows\\System32\\conhost.exe",
             "start_time": "2026-01-07 15:57:57.461",
@@ -1824,7 +1799,7 @@
                 "treeid": "25a026bdd54385f3aaefb8e1723f5be97b7c36e255b2c48f7f7f8a66d9df7eb8",
                 "processtree": "?sys32\\waasmedicagent.exe",
                 "time_observed": "2026-01-07 15:57:57.436",
-                "session": "ytva6zY4YG3XufNv9Sf6X"
+                "session": "4k7UxHgrGuZwbew6vnf54f"
             },
             "pimage": "C:\\Windows\\System32\\WaaSMedicAgent.exe",
             "pcommand_line": "C:\\WINDOWS\\System32\\WaaSMedicAgent.exe 13f7b9766d0715576a6cb1a75cec8e36 XJ0AOzmVvU28YI6g.0.0.0",
@@ -1847,7 +1822,7 @@
                 "treeid": "a364a5fcf64b5d9e29ba27262a73ccfbb88725651716677862622411c7d3d2f3",
                 "processtree": "?sys32\\services.exe",
                 "time_observed": "2026-01-07 15:57:53.014",
-                "session": "ytva6zY4YG3XufNv9Sf6X"
+                "session": "4k7UxHgrGuZwbew6vnf54f"
             },
             "image": "C:\\Windows\\System32\\services.exe",
             "start_time": "2026-01-07 15:57:53.014",
@@ -1873,7 +1848,7 @@
                 "treeid": "0403666ba47c42e64870de53db6e22790d0a17444681687fea725c88988ee940",
                 "processtree": "?sys32\\auditpol.exe",
                 "time_observed": "2026-01-07 15:57:34.230",
-                "session": "ytva6zY4YG3XufNv9Sf6X"
+                "session": "4k7UxHgrGuZwbew6vnf54f"
             },
             "image": "C:\\Windows\\SysWOW64\\auditpol.exe",
             "start_time": "2026-01-07 15:57:34.230",
@@ -1899,7 +1874,7 @@
                 "treeid": "0403666ba47c42e64870de53db6e22790d0a17444681687fea725c88988ee940",
                 "processtree": "?sys32\\auditpol.exe",
                 "time_observed": "2026-01-07 15:57:34.147",
-                "session": "ytva6zY4YG3XufNv9Sf6X"
+                "session": "4k7UxHgrGuZwbew6vnf54f"
             },
             "image": "C:\\Windows\\SysWOW64\\auditpol.exe",
             "start_time": "2026-01-07 15:57:34.147",
@@ -1925,7 +1900,7 @@
                 "treeid": "0403666ba47c42e64870de53db6e22790d0a17444681687fea725c88988ee940",
                 "processtree": "?sys32\\auditpol.exe",
                 "time_observed": "2026-01-07 15:57:34.103",
-                "session": "ytva6zY4YG3XufNv9Sf6X"
+                "session": "4k7UxHgrGuZwbew6vnf54f"
             },
             "image": "C:\\Windows\\SysWOW64\\auditpol.exe",
             "start_time": "2026-01-07 15:57:34.103",
@@ -1951,7 +1926,7 @@
                 "treeid": "0403666ba47c42e64870de53db6e22790d0a17444681687fea725c88988ee940",
                 "processtree": "?sys32\\auditpol.exe",
                 "time_observed": "2026-01-07 15:57:33.952",
-                "session": "ytva6zY4YG3XufNv9Sf6X"
+                "session": "4k7UxHgrGuZwbew6vnf54f"
             },
             "image": "C:\\Windows\\SysWOW64\\auditpol.exe",
             "start_time": "2026-01-07 15:57:33.952",
@@ -1973,11 +1948,11 @@
                 "tag": "?sys32\\services.exe",
                 "ontology_id": "process_6rgaqhBxDNksirIXNQnOEN",
                 "service_name": "CAPE",
-                "guid": "{BB738005-7EBE-4160-B27F-8C8924A78DB9}",
+                "guid": "{87F351BF-4315-43AA-ADCD-7610C7F1A9C2}",
                 "treeid": "a364a5fcf64b5d9e29ba27262a73ccfbb88725651716677862622411c7d3d2f3",
                 "processtree": "?sys32\\services.exe",
                 "time_observed": "2026-01-07 15:57:53.050",
-                "session": "ytva6zY4YG3XufNv9Sf6X"
+                "session": "4k7UxHgrGuZwbew6vnf54f"
             },
             "image": "C:\\Windows\\System32\\services.exe",
             "start_time": "2026-01-07 15:57:53.050",
