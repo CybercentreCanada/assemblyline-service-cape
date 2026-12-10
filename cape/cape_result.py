@@ -2968,93 +2968,55 @@ def process_ETW(artifacts: Dict[str, Any]) -> Dict[str, Any]:
                         if content.get("QueryResults", None):
                             ETW_result[artifact][content["QueryName"]]["responses"].append(content["QueryResults"])
                 elif artifact == "network":
-                    if content["EventHeader"]["EventDescriptor"]["Id"] in [1002, 1033]: #TCPREQUESTCONNECT and TCPCONNECTTCBCOMPLETE
-                        if content["EventHeader"]["ProcessId"] not in ETW_result[artifact].keys():
-                            ETW_result[artifact][content["EventHeader"]["ProcessId"]] = []
+                    if content["event_id"] in [12, 15, 28, 31]: #tcp
+                        if content["pid"] not in ETW_result[artifact].keys():
+                            ETW_result[artifact][content["pid"]] = []
                         src = None
                         src_port = -1
                         dst = None
                         dst_port = -1
-                        src_match = re_match(ETW_ADDR_REGEX, content["LocalAddress"])
-                        dst_match = re_match(ETW_ADDR_REGEX, content["RemoteAddress"])
-                        if not src_match or not dst_match:
-                            continue
                         try:
-                            src = src_match.group(1)
-                            src_port = src_match.group(2)
-                            dst = dst_match.group(1)
-                            dst_port = dst_match.group(2)
+                            src = content["src_ip"]
+                            src_port = content["src_port"]
+                            dst = content["dst_ip"]
+                            dst_port = content["dst_port"]
                         except Exception as e:
                             continue
-                        timestamp = datetime(1601, 1, 1) + timedelta(seconds=content["EventHeader"]["TimeStamp"]/10000000)
+                        timestamp = datetime(1601, 1, 1) + timedelta(seconds=content["timestamp"]/10000000)
                         event = {
                             "timestamp": format_time(timestamp, LOCAL_FMT_WITH_MS),
-                            "type": content["Task Name"],
+                            "type": content["event_type"],
                             "src": src,
                             "src_port": src_port,
                             "dst": dst,
                             "dst_port": dst_port
                         }
-                        ETW_result[artifact][content["EventHeader"]["ProcessId"]].append(event)
+                        ETW_result[artifact][content["pid"]].append(event)
 
-                    if content["EventHeader"]["EventDescriptor"]["Id"] in [1169, 1170]: #UDPENDPOINTSENDMESSAGES and UdpEndpointReceiveMessages
-                        if content["EventHeader"]["ProcessId"] not in ETW_result[artifact].keys():
-                            ETW_result[artifact][content["EventHeader"]["ProcessId"]] = []
+                    if content["event_id"] in [42, 58]: #udp
+                        if content["pid"] not in ETW_result[artifact].keys():
+                            ETW_result[artifact][content["pid"]] = []
                         src = None
                         src_port = -1
                         dst = None
                         dst_port = -1
-                        src_match = re_match(ETW_SOCK_ADDR_REGEX, content["LocalSockAddr"])
-                        dst_match = re_match(ETW_SOCK_ADDR_REGEX, content["RemoteSockAddr"])
-                        if not src_match or not dst_match:
-                            continue
                         try:
-                            src = src_match.group(1) if src_match.group(1) != "0:0" else "127.0.0.1"
-                            src_port = src_match.group(2)
-                            dst = dst_match.group(1) if dst_match.group(1) != "0:0" else "127.0.0.1"
-                            dst_port = dst_match.group(2)
+                            src = content["src_ip"] if content["src_ip"] != "0:0" else "127.0.0.1"
+                            src_port = content["src_port"]
+                            dst = content["dst_ip"] if content["dst_ip"] != "0:0" else "127.0.0.1"
+                            dst_port = content["dst_port"]
                         except Exception as e:
                             continue
-                        timestamp = datetime(1601, 1, 1) + timedelta(seconds=content["EventHeader"]["TimeStamp"]/10000000)
+                        timestamp = datetime(1601, 1, 1) + timedelta(seconds=content["timestamp"]/10000000)
                         event = {
                             "timestamp": format_time(timestamp, LOCAL_FMT_WITH_MS),
-                            "type": content["Task Name"],
+                            "type": content["event_type"],
                             "src": src,
                             "src_port": src_port,
                             "dst": dst,
                             "dst_port": dst_port
                         }
-                        ETW_result[artifact][content["EventHeader"]["ProcessId"]].append(event)
-
-
-                    if content["EventHeader"]["EventDescriptor"]["Id"] == 1422: #ICMPSENDRECV
-                        if content["EventHeader"]["ProcessId"] not in ETW_result[artifact].keys():
-                            ETW_result[artifact][content["EventHeader"]["ProcessId"]] = []
-                        src = None
-                        dst = None
-                        src_match = re_match(IP_REGEX, content["SourceAddress"])
-                        dst_match = re_match(IP_REGEX, content["DestAddress"])
-                        if not src_match or not dst_match:
-                            continue
-                        try:
-                            src = src_match.group(1)
-                            src_port = src_match.group(2)
-                            dst = dst_match.group(1)
-                            dst_port = dst_match.group(2)
-                        except Exception as e:
-                            continue
-                        timestamp = datetime(1601, 1, 1) + timedelta(seconds=content["EventHeader"]["TimeStamp"]/10000000)
-                        event = {
-                            "timestamp": format_time(timestamp, LOCAL_FMT_WITH_MS),
-                            "type": content["Task Name"],
-                            "src": src,
-                            "dst": dst,
-                            "transport_protocol" : content["IPTransportProtocol"],
-                            "direction": content["PathDirection"],
-                            "icmp_type": content["IcmpType"],
-                            "icmp_code": content["IcmpCode"],
-                        }
-                        ETW_result[artifact][content["EventHeader"]["ProcessId"]].append(event)
+                        ETW_result[artifact][content["pid"]].append(event)
 
                 elif artifact == "processes":
                     if content["EventHeader"]["EventDescriptor"]["Id"] == 1: #PROCESSSTART
