@@ -665,10 +665,10 @@ PS1_COMMANDS_PATH = os.path.join("/tmp", "commands.ps1")
 BUFFER_PATH = os.path.join("/tmp", "buffers")
 BROWSER_PATH = os.path.join("browser", "requests.log")
 CLIPBOARD_PATH = os.path.join("/tmp", "clipboard")
-ETW_PATH = "ETW"
-ETW_DNS_PATH = os.path.join(ETW_PATH, "etw_dns.json")
-ETW_NET_PATH = os.path.join(ETW_PATH, "etw_netevent.json")
-ETW_PROC_PATH = os.path.join(ETW_PATH, "etw_proc_spoof.json")
+ETW_PATH = "aux"
+ETW_DNS_PATH = os.path.join(ETW_PATH, "dns_etw.json")
+ETW_NET_PATH = os.path.join(ETW_PATH, "network_etw.json")
+ETW_PROC_PATH = os.path.join(ETW_PATH, "proc_spoof_etw.json")
 ETW_WMI_PATH = os.path.join(ETW_PATH, "wmi_etw.json")
 
 # noinspection PyBroadException
