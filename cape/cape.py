@@ -2230,6 +2230,7 @@ class CAPE(ServiceBase):
                         file_name_map[file_json["path"]] = file_json["filepath"].split("\\")[-1]
             except Exception as e:
                 self.log.exception(f"Unable to parse files.json for task {task_id}. Exception: {e}")
+                return {}
         artifact = {
             "name": member_name,
             "path": os.path.join(task_dir, member_name),
